@@ -1,7 +1,8 @@
-# This page is the project's journal, the ideas and decisions made during the development can be found here
+# Introduction
+This page is the project's journal, the ideas and decisions made during the development can be found here
 
-## 2024-10-15
-This is the first day of development.
+## Day 1
+**2024-10-15**
 
 After a [search](https://blog.logrocket.com/state-rust-gui-libraries/) it was decided that the GUI will be written in [slint](https://github.com/slint-ui/slint).
 For the following reasons:
@@ -36,3 +37,7 @@ The board will be represented by an array of u16 with size of 81. For each value
 
 Using a u16 with a representation of 1bit per value is more space consuming than using 4 bits to encode the values from 0-9 (0 if empty) but to manage possible values in each cell this choice is the most efficient since comparing all the cells in a row, column and grid with an OR will allow to calculate the possible values for any cell (24 operations, where all the bit with 0 are possible for that cell).
 
+# Day 2
+**2024-10-16**
+
+In order to implement this system there should be created an UML User-Case Diagram
